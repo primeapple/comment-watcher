@@ -39,7 +39,7 @@
     "node": ">=24.0.0"
   },
   "dependencies": {
-    "chokidar": "^4.0.3",
+    "chokidar": "^6.0.0",
     "ignore": "^7.0.17"
   }
 }
