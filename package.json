@@ -40,6 +40,6 @@
   },
   "dependencies": {
     "chokidar": "^4.0.3",
-    "ignore": "^7.0.16"
+    "ignore": "^7.0.17"
   }
 }
