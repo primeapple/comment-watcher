@@ -1,0 +1,45 @@
+{
+  "name": "comment-watcher",
+  "version": "0.1.0",
+  "description": "Minimal editor-comment watcher extension for pi",
+  "type": "module",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pi-package"
+  ],
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "docs/spec.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --experimental-test-module-mocks --test src/*.test.ts",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "biome:migrate": "biome migrate --write",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.8",
+    "@earendil-works/pi-coding-agent": "1.6.0",
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "ignore": "^7.0.16"
+  }
+}
